@@ -1,4 +1,4 @@
-# First Game
+# Knight on the Rise
 
 A small pixel-art platformer made in Godot 4. Play as a knight and collect all 21 coins. Some sit on the lower bridges, others are tucked above the starting area, and the last stretch takes you up an elevator.
 
