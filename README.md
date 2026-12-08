@@ -2,7 +2,9 @@
 
 A small pixel-art platformer made in Godot 4. Play as a knight and collect all 21 coins. Some sit on the lower bridges, others are tucked above the starting area, and the last stretch takes you up an elevator.
 
-![The knight between two routes in the opening area, with coins above the grass ledges and along the lower bridge.](docs/screenshots/opening.png)
+[![Play in browser on itch.io](docs/play-button.svg)](https://nishik2811-cell.itch.io/knight-on-the-rise)
+
+![The knight jumps toward a coin on the upper grass ledge while a green slime patrols the bridge below.](docs/screenshots/opening.png)
 
 ## Play locally
 
@@ -25,7 +27,7 @@ The purple slime moves faster than the green ones. Touching a slime from the sid
 
 | The slime patrol | The elevator |
 | --- | --- |
-| ![The knight above a purple slime on a sandy stretch with palms and a crate.](docs/screenshots/slime-patrol.png) | ![A green lift beside a tall cliff at the “Ride it up!” sign.](docs/screenshots/elevator.png) |
+| ![The knight drops from a crate toward a purple slime between two palm trees.](docs/screenshots/slime-patrol.png) | ![The knight rides the green elevator up the cliff with a slime waiting on the upper ledge.](docs/screenshots/elevator.png) |
 | Jump over the purple slime or time a stomp as it passes beneath you. | Wait for the lift to come down, then ride it to the upper ledge. |
 
 ## Project files

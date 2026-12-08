@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img" aria-label="Play in browser on itch.io">
+  <title>Play in browser on itch.io</title>
+  <rect x="0" y="4" width="260" height="52" rx="8" fill="#B23A3A"/>
+  <rect x="0" y="0" width="260" height="50" rx="8" fill="#FA5C5C"/>
+  <path d="M24 13 L24 37 L44 25 Z" fill="#FFFFFF"/>
+  <text x="58" y="23" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">PLAY IN BROWSER</text>
+  <text x="58" y="40" font-family="Verdana, 'DejaVu Sans', Arial, sans-serif" font-size="11" fill="#FFE3E3">on itch.io · no download</text>
+</svg>
