@@ -1,0 +1,85 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/slime.gd" id="1_slime"]
+[ext_resource type="Texture2D" path="res://assets/sprites/slime_green.png" id="2_tex"]
+[ext_resource type="PackedScene" path="res://scenes/killzone.tscn" id="3_kz"]
+[ext_resource type="AudioStream" path="res://assets/sounds/tap.wav" id="4_snd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slime0"]
+atlas = ExtResource("2_tex")
+region = Rect2(0, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slime1"]
+atlas = ExtResource("2_tex")
+region = Rect2(24, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slime2"]
+atlas = ExtResource("2_tex")
+region = Rect2(48, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slime3"]
+atlas = ExtResource("2_tex")
+region = Rect2(72, 24, 24, 24)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slimehurt"]
+atlas = ExtResource("2_tex")
+region = Rect2(48, 48, 24, 24)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_slime"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slimehurt")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slime0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slime1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slime2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_slime3")
+}],
+"loop": true,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_slime"]
+size = Vector2(12, 8)
+
+[node name="Slime" type="Node2D"]
+script = ExtResource("1_slime")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -12)
+sprite_frames = SubResource("SpriteFrames_slime")
+autoplay = "default"
+
+[node name="Killzone" parent="." instance=ExtResource("3_kz")]
+stompable = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone"]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_slime")
+
+[node name="Rays" type="Node2D" parent="."]
+
+[node name="WallRay" type="RayCast2D" parent="Rays"]
+position = Vector2(0, -6)
+target_position = Vector2(10, 0)
+
+[node name="FloorRay" type="RayCast2D" parent="Rays"]
+position = Vector2(8, -2)
+target_position = Vector2(0, 8)
+
+[node name="StompSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_snd")
